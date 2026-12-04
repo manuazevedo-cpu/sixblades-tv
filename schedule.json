@@ -172,22 +172,22 @@
   },
   {
    "date": "2026-12-03",
+   "start": "18:00",
+   "duration": 60,
+   "title": "C.O.R.E. Leadership Program Classes",
+   "color": "red",
+   "instructors": [
+    "Matheus Loureiro"
+   ]
+  },
+  {
+   "date": "2026-12-03",
    "start": "18:15",
    "duration": 60,
    "title": "Jiu Jitsu: Fundamentals & Intermediate (13+)",
    "color": "blue",
    "instructors": [
     "Alex Bely"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "start": "18:30",
-   "duration": 75,
-   "title": "C.O.R.E. Leadership Program Classes",
-   "color": "red",
-   "instructors": [
-    "Matheus Loureiro"
    ]
   },
   {
