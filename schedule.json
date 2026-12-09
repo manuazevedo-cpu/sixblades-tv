@@ -37,7 +37,7 @@
    "title": "Jiu Jitsu: All Levels (13+)",
    "color": "red",
    "instructors": [
-    "Rodrigo Antunes"
+    "Alex Bely"
    ]
   },
   {
@@ -48,46 +48,6 @@
    "color": "blue",
    "instructors": [
     "Thor Evans"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "start": "16:10",
-   "duration": 50,
-   "title": "Jiu Jitsu: Little Champs (3 - 6yrs)",
-   "color": "purple",
-   "instructors": [
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "start": "17:10",
-   "duration": 50,
-   "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
-   "color": "teal",
-   "instructors": [
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "start": "17:10",
-   "duration": 50,
-   "title": "Juniors Black Belt Club (By Invitation Only)",
-   "color": "black",
-   "instructors": [
-    "Rodrigo Antunes"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "start": "18:15",
-   "duration": 60,
-   "title": "Jiu Jitsu: Fundamentals & Intermediate (13+)",
-   "color": "blue",
-   "instructors": [
-    "Alex Bely"
    ]
   },
   {
@@ -101,36 +61,6 @@
    ]
   },
   {
-   "date": "2026-12-09",
-   "start": "16:10",
-   "duration": 50,
-   "title": "Jiu Jitsu: Little Champs (3 - 6yrs) & Tiny Grapplers (3- 4yrs)",
-   "color": "purple",
-   "instructors": [
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "start": "17:10",
-   "duration": 50,
-   "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
-   "color": "teal",
-   "instructors": [
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "start": "18:15",
-   "duration": 60,
-   "title": "No Gi: Fundamentals (13+)",
-   "color": "yellow",
-   "instructors": [
-    "Rodrigo Antunes"
-   ]
-  },
-  {
    "date": "2026-12-10",
    "start": "12:00",
    "duration": 60,
@@ -168,16 +98,6 @@
    "color": "black",
    "instructors": [
     "Rodrigo Antunes"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "start": "18:15",
-   "duration": 60,
-   "title": "Jiu Jitsu: Fundamentals & Intermediate (13+)",
-   "color": "blue",
-   "instructors": [
-    "Alex Bely"
    ]
   },
   {
@@ -279,7 +199,7 @@
    "title": "Jiu Jitsu: All Levels (13+)",
    "color": "red",
    "instructors": [
-    "Rodrigo Antunes"
+    "Alex Bely"
    ]
   },
   {
@@ -329,7 +249,7 @@
    "title": "Jiu Jitsu: Fundamentals & Intermediate (13+)",
    "color": "blue",
    "instructors": [
-    "Alex Bely"
+    "Rodrigo Antunes"
    ]
   },
   {
@@ -369,7 +289,8 @@
    "title": "No Gi: Fundamentals (13+)",
    "color": "yellow",
    "instructors": [
-    "Rodrigo Antunes"
+    "Rodrigo Antunes",
+    "Matheus Loureiro"
    ]
   },
   {
