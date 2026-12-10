@@ -51,16 +51,6 @@
    ]
   },
   {
-   "date": "2026-12-09",
-   "start": "06:30",
-   "duration": 60,
-   "title": "No Gi: Fundamentals (13+)",
-   "color": "yellow",
-   "instructors": [
-    "Rodrigo Antunes"
-   ]
-  },
-  {
    "date": "2026-12-10",
    "start": "12:00",
    "duration": 60,
@@ -98,16 +88,6 @@
    "color": "black",
    "instructors": [
     "Rodrigo Antunes"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "start": "18:30",
-   "duration": 60,
-   "title": "C.O.R.E. Leadership Program Graduation",
-   "color": "red",
-   "instructors": [
-    "Matheus Loureiro"
    ]
   },
   {
