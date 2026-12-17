@@ -263,19 +263,9 @@
   },
   {
    "date": "2026-12-22",
-   "start": "12:00",
+   "start": "09:00",
    "duration": 60,
-   "title": "Jiu Jitsu: Fundamentals & Intermediate (13+)",
-   "color": "blue",
-   "instructors": [
-    "Thor Evans"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "start": "16:10",
-   "duration": 50,
-   "title": "Jiu Jitsu: Little Champs (3 - 6yrs)",
+   "title": "Jiu Jitsu: Little Champs (3 - 6yrs) & Tiny Grapplers (3- 4yrs)",
    "color": "purple",
    "instructors": [
     "Matheus Loureiro"
@@ -283,8 +273,8 @@
   },
   {
    "date": "2026-12-22",
-   "start": "17:10",
-   "duration": 50,
+   "start": "10:00",
+   "duration": 60,
    "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
    "color": "teal",
    "instructors": [
@@ -293,12 +283,12 @@
   },
   {
    "date": "2026-12-22",
-   "start": "17:10",
-   "duration": 50,
-   "title": "Juniors Black Belt Club (By Invitation Only)",
-   "color": "black",
+   "start": "12:00",
+   "duration": 60,
+   "title": "Jiu Jitsu: Fundamentals & Intermediate (13+)",
+   "color": "blue",
    "instructors": [
-    "Rodrigo Antunes"
+    "Thor Evans"
    ]
   },
   {
@@ -323,8 +313,8 @@
   },
   {
    "date": "2026-12-23",
-   "start": "16:10",
-   "duration": 50,
+   "start": "09:00",
+   "duration": 60,
    "title": "Jiu Jitsu: Little Champs (3 - 6yrs) & Tiny Grapplers (3- 4yrs)",
    "color": "purple",
    "instructors": [
@@ -333,33 +323,12 @@
   },
   {
    "date": "2026-12-23",
-   "start": "17:10",
-   "duration": 50,
+   "start": "10:00",
+   "duration": 60,
    "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
    "color": "teal",
    "instructors": [
     "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "start": "18:15",
-   "duration": 60,
-   "title": "No Gi: Fundamentals (13+)",
-   "color": "yellow",
-   "instructors": [
-    "Rodrigo Antunes",
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "start": "18:15",
-   "duration": 50,
-   "title": "Womens Only Class",
-   "color": "red",
-   "instructors": [
-    "Leanna Dittrich"
    ]
   }
  ]
