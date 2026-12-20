@@ -1,227 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-14",
-   "start": "06:30",
-   "duration": 60,
-   "title": "Jiu Jitsu: All Levels (13+)",
-   "color": "red",
-   "instructors": [
-    "Rodrigo Antunes"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "start": "16:10",
-   "duration": 50,
-   "title": "Jiu Jitsu: Little Champs (3 - 6yrs) & Tiny Grapplers (3- 4yrs)",
-   "color": "purple",
-   "instructors": [
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "start": "17:10",
-   "duration": 50,
-   "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
-   "color": "teal",
-   "instructors": [
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "start": "18:15",
-   "duration": 75,
-   "title": "Jiu Jitsu: All Levels (13+)",
-   "color": "red",
-   "instructors": [
-    "Alex Bely"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "start": "12:00",
-   "duration": 60,
-   "title": "Jiu Jitsu: Fundamentals & Intermediate (13+)",
-   "color": "blue",
-   "instructors": [
-    "Thor Evans"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "start": "16:10",
-   "duration": 50,
-   "title": "Jiu Jitsu: Little Champs (3 - 6yrs)",
-   "color": "purple",
-   "instructors": [
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "start": "17:10",
-   "duration": 50,
-   "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
-   "color": "teal",
-   "instructors": [
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "start": "17:10",
-   "duration": 50,
-   "title": "Juniors Black Belt Club (By Invitation Only)",
-   "color": "black",
-   "instructors": [
-    "Rodrigo Antunes"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "start": "18:15",
-   "duration": 60,
-   "title": "Jiu Jitsu: Fundamentals & Intermediate (13+)",
-   "color": "blue",
-   "instructors": [
-    "Rodrigo Antunes"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "start": "06:30",
-   "duration": 60,
-   "title": "No Gi: Fundamentals (13+)",
-   "color": "yellow",
-   "instructors": [
-    "Rodrigo Antunes"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "start": "16:10",
-   "duration": 50,
-   "title": "Jiu Jitsu: Little Champs (3 - 6yrs) & Tiny Grapplers (3- 4yrs)",
-   "color": "purple",
-   "instructors": [
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "start": "17:10",
-   "duration": 50,
-   "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
-   "color": "teal",
-   "instructors": [
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "start": "18:15",
-   "duration": 60,
-   "title": "No Gi: Fundamentals (13+)",
-   "color": "yellow",
-   "instructors": [
-    "Rodrigo Antunes",
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "start": "18:15",
-   "duration": 50,
-   "title": "Womens Only Class",
-   "color": "red",
-   "instructors": [
-    "Leanna Dittrich"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "start": "12:00",
-   "duration": 60,
-   "title": "Jiu Jitsu: Fundamentals & Intermediate (13+)",
-   "color": "blue",
-   "instructors": [
-    "Thor Evans"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "start": "16:10",
-   "duration": 50,
-   "title": "Jiu Jitsu: Little Champs (3 - 6yrs)",
-   "color": "purple",
-   "instructors": [
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "start": "17:10",
-   "duration": 50,
-   "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
-   "color": "teal",
-   "instructors": [
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "start": "17:10",
-   "duration": 50,
-   "title": "Juniors Black Belt Club (By Invitation Only)",
-   "color": "black",
-   "instructors": [
-    "Rodrigo Antunes"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "start": "18:15",
-   "duration": 60,
-   "title": "Jiu Jitsu: Fundamentals & Intermediate (13+)",
-   "color": "blue",
-   "instructors": [
-    "Alex Bely"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "start": "06:30",
-   "duration": 60,
-   "title": "Jiu Jitsu: All Levels (13+)",
-   "color": "red",
-   "instructors": [
-    "Rodrigo Antunes"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "start": "18:00",
-   "duration": 60,
-   "title": "Open Mat",
-   "color": "black",
-   "instructors": [
-    "Matheus Loureiro"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "start": "10:00",
-   "duration": 120,
-   "title": "Winter Grading",
-   "color": "black",
-   "instructors": [
-    "Rodrigo Antunes"
-   ]
-  },
-  {
    "date": "2026-12-21",
    "start": "06:30",
    "duration": 60,
@@ -323,6 +102,116 @@
   },
   {
    "date": "2026-12-23",
+   "start": "10:00",
+   "duration": 60,
+   "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
+   "color": "teal",
+   "instructors": [
+    "Matheus Loureiro"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "start": "06:30",
+   "duration": 60,
+   "title": "Jiu Jitsu: All Levels (13+)",
+   "color": "red",
+   "instructors": [
+    "Rodrigo Antunes"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "start": "16:10",
+   "duration": 50,
+   "title": "Jiu Jitsu: Little Champs (3 - 6yrs) & Tiny Grapplers (3- 4yrs)",
+   "color": "purple",
+   "instructors": [
+    "Matheus Loureiro"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "start": "17:10",
+   "duration": 50,
+   "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
+   "color": "teal",
+   "instructors": [
+    "Matheus Loureiro"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "start": "18:15",
+   "duration": 75,
+   "title": "Jiu Jitsu: All Levels (13+)",
+   "color": "red",
+   "instructors": [
+    "Alex Bely"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "start": "09:00",
+   "duration": 60,
+   "title": "Jiu Jitsu: Little Champs (3 - 6yrs) & Tiny Grapplers (3- 4yrs)",
+   "color": "purple",
+   "instructors": [
+    "Matheus Loureiro"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "start": "10:00",
+   "duration": 60,
+   "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
+   "color": "teal",
+   "instructors": [
+    "Matheus Loureiro"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "start": "12:00",
+   "duration": 60,
+   "title": "Jiu Jitsu: Fundamentals & Intermediate (13+)",
+   "color": "blue",
+   "instructors": [
+    "Thor Evans"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "start": "18:15",
+   "duration": 60,
+   "title": "Jiu Jitsu: Fundamentals & Intermediate (13+)",
+   "color": "blue",
+   "instructors": [
+    "Rodrigo Antunes"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "start": "06:30",
+   "duration": 60,
+   "title": "No Gi: Fundamentals (13+)",
+   "color": "yellow",
+   "instructors": [
+    "Rodrigo Antunes"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "start": "09:00",
+   "duration": 60,
+   "title": "Jiu Jitsu: Little Champs (3 - 6yrs) & Tiny Grapplers (3- 4yrs)",
+   "color": "purple",
+   "instructors": [
+    "Matheus Loureiro"
+   ]
+  },
+  {
+   "date": "2026-12-30",
    "start": "10:00",
    "duration": 60,
    "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
