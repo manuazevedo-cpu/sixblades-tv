@@ -102,11 +102,33 @@
   },
   {
    "date": "2026-12-30",
+   "start": "09:00",
+   "duration": 60,
+   "title": "Open Mat",
+   "color": "black",
+   "instructors": [
+    "Rodrigo Antunes",
+    "Matheus Loureiro"
+   ]
+  },
+  {
+   "date": "2026-12-30",
    "start": "10:00",
    "duration": 60,
    "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
    "color": "teal",
    "instructors": [
+    "Matheus Loureiro"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "start": "10:00",
+   "duration": 60,
+   "title": "Open Mat",
+   "color": "black",
+   "instructors": [
+    "Rodrigo Antunes",
     "Matheus Loureiro"
    ]
   },
