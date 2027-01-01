@@ -133,6 +133,38 @@
    ]
   },
   {
+   "date": "2027-01-02",
+   "start": "09:00",
+   "duration": 50,
+   "title": "Jiu Jitsu: Little Champs (3 - 6yrs) & Tiny Grapplers (3- 4yrs)",
+   "color": "purple",
+   "instructors": [
+    "Matheus Loureiro",
+    "Theo Robison"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "start": "10:00",
+   "duration": 50,
+   "title": "Jiu Jitsu: Juniors (7 - 12yrs)",
+   "color": "teal",
+   "instructors": [
+    "Matheus Loureiro",
+    "Theo Robison"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "start": "11:00",
+   "duration": 60,
+   "title": "Jiu Jitsu: Fundamentals & Intermediate",
+   "color": "blue",
+   "instructors": [
+    "Steve Toyryla"
+   ]
+  },
+  {
    "date": "2027-01-05",
    "start": "12:00",
    "duration": 60,
